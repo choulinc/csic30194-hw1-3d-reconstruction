@@ -1,0 +1,9 @@
+{
+  "reconstruction_python": "/home/ubuntu/hw1_3d_reconstruction/.venv/bin/python",
+  "phase1_captures": [
+    "/home/ubuntu/hw1_3d_reconstruction/eval/first_floor/first_floor"
+  ],
+  "replica_scene": "/home/ubuntu/hw1_3d_reconstruction/replica_v1/apartment_0/habitat/mesh_semantic.ply",
+  "habitat_collection_environment_ready": false,
+  "next_step": "Ask the agent to run native checks and Phase 1 reconstruction. Phase 2 still requires Habitat installation and a student-collected capture."
+}

@@ -1,0 +1,50 @@
+Renderer: llvmpipe (LLVM 20.1.2, 256 bits) by Mesa
+OpenGL version: 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.4
+Using optional features:
+    GL_ARB_vertex_array_object
+    GL_ARB_ES2_compatibility
+    GL_ARB_separate_shader_objects
+    GL_ARB_robustness
+    GL_ARB_texture_storage
+    GL_ARB_texture_view
+    GL_ARB_framebuffer_no_attachments
+    GL_ARB_invalidate_subdata
+    GL_ARB_texture_storage_multisample
+    GL_ARB_multi_bind
+    GL_ARB_direct_state_access
+    GL_ARB_get_texture_sub_image
+    GL_ARB_texture_filter_anisotropic
+    GL_KHR_debug
+    GL_KHR_parallel_shader_compile
+Using driver workarounds:
+    no-layout-qualifiers-on-old-glsl
+    mesa-implementation-color-read-format-dsa-explicit-binding
+    mesa-dsa-createquery-except-pipeline-stats
+    mesa-forward-compatible-line-width-range
+[01:19:44:575818]:[Warning]:[Metadata] SceneDatasetAttributes.cpp(107)::addNewSceneInstanceToDataset : Dataset : 'default' : Lighting Layout Attributes 'no_lights' specified in Scene Attributes but does not exist in dataset, so creating default.
+[01:19:44:576014]:[Warning]:[Scene] SemanticScene.h(331)::checkFileExists : ::loadSemanticSceneDescriptor: File `/home/ubuntu/hw1_3d_reconstruction/replica_v1/apartment_0/habitat/mesh_semantic.scn` does not exist.  Aborting load.
+[01:19:53:928003]:[Error]:[Assets] ResourceManager.cpp(958)::loadStageInternal : Reloading asset `/home/ubuntu/hw1_3d_reconstruction/replica_v1/apartment_0/habitat/mesh_semantic.ply` with different configuration not currently supported.Asset may not be rendered correctly.
+Captured 1/320 frames
+Captured 26/320 frames
+Captured 51/320 frames
+Captured 76/320 frames
+Captured 101/320 frames
+Captured 126/320 frames
+Captured 151/320 frames
+Captured 176/320 frames
+Captured 201/320 frames
+Captured 226/320 frames
+Captured 251/320 frames
+Captured 276/320 frames
+Captured 301/320 frames
+{
+  "capture_path": "/home/ubuntu/hw1_3d_reconstruction/eval/_data/second_floor/B123245028_wide",
+  "frame_count": 304,
+  "upper_navmesh_height_m": 1.4000000000000001,
+  "zone_frame_counts": {
+    "benign": 18,
+    "moderate": 58,
+    "severe": 0,
+    "outside": 228
+  }
+}

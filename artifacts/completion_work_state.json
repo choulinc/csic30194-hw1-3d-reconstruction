@@ -1,0 +1,59 @@
+{
+  "objective": "Complete original HW1 implementation, actual two-floor experiments and English report; final flat-root B123245028_hw1.zip, no data/experiments/scene artifacts inside.",
+  "student_id": "B123245028",
+  "project": "/home/ubuntu/hw1_3d_reconstruction",
+  "native_python": "/home/ubuntu/hw1_3d_reconstruction/.venv/bin/python",
+  "habitat_python": "/home/ubuntu/hw1_3d_reconstruction/.habitat/bin/python",
+  "tests": "24/24 native+RDF tests passed; tests/validation_summary.json",
+  "phase1": {
+    "capture": "eval/first_floor/first_floor",
+    "frames": 191,
+    "stems": "1..191",
+    "fine_baseline": "floor1_v005: 0.0588348073m,626.7353s",
+    "coarse_baseline": "floor1_v008:0.27400694m,159.8725s",
+    "aggressive_selection": "165frames:8.47829395m,148.021s; failed11bridges",
+    "conservative_selection": "190frames excludingONLY114 viaRawPointCount>=185000:0.270932403m,159.5573s; subset-dependent smalldifference",
+    "evidence": "Bothfine/coarse1522complete factors; fullhistoryinexperiments/floor1_v008/experiment_findings.json; queriescopiedtop-levelqueries/"
+  },
+  "phase2_original": {
+    "capture": "eval/_data/second_floor/B123245028_auto",
+    "frames": 320,
+    "sensor_y": 2.9252347946,
+    "goals_reached": 9,
+    "zones": {
+      "benign": 29,
+      "moderate": 50,
+      "severe": 16,
+      "outside": 225
+    },
+    "coarse_baseline": "floor2_v008:6.126196m121.5623s;2554factors",
+    "coarse_selected": "294frames:11.075477m123.48s;failedmaxgap8",
+    "fine_baseline": "floor2_v005 completed:10.6594379042m,424.9361s; lower localRMSE median.01964 still globallywrong. All2554factorscomplete.",
+    "failure": "Near-wallframe144 all262144validdepth butdepth.246-.373m,120voxels,ICP0corr/RMSE0: geometricdegeneracy."
+  },
+  "phase2_wide": {
+    "owner_agent": "/root/phase2_runtime",
+    "capture": "eval/_data/second_floor/B123245028_wide",
+    "configuration": "configs/second_floor_wide.yaml hfov120 ONLYcamerachange;standoffgoalradius.9 vs.35, seed28, originalnoise/zonesseed20, step.2 turn6 unchanged",
+    "state": "NativecaptureCOMPLETE304frames; all9goals+return; activeagent runningfloor2_wide_v008 baseline now125/304; expectconservative/controlselectedafteractualevidence.",
+    "next": "Agent to run floor2_wide_v008 baseline and evidence-justified selected. Preserve failedoriginalexperiments.",
+    "zone_frames": {
+      "benign": 18,
+      "moderate": 58,
+      "severe": 0,
+      "outside": 228
+    },
+    "confound": "First-match overlappingzones +largergoalradius avoidedexclusive severe effect despite unchangedzoneparameters; mustdisclose andnotisolateFOVcausality."
+  },
+  "bonus": "artifacts/bonus_icp.json fixedfirst32frames,v.08,seed0;Open3D .0109663m12.4245s vsmyICP .0529322m14.0743s;exactidenticalRANSAC31pairs. Limitedprefixonly.",
+  "report_owner": "/root/workflow_report (idle preparingtemplate; nofinalrenderuntilrootanalysis.json+inputs)",
+  "report_required_inputs": "analysis.json observed_findings(4shortparagraphs),limitations(2-3lines),phase2_capture{path,route,frame_count},run_labels{manifestbasename:shortlabel},figure_runs[manifestbasenames],verification_experiments[names]. Templateautoallrunhistorymetrics andbonus. CopyallRQstoqueries/.",
+  "remaining": [
+    "Finishnewwidebaselineandselected; inspectmapquality",
+    "Copyphase2allactualqueriesintoqueries/",
+    "Writeactualanalysis.json(4shortEnglishparagraphs+limitations+widecapturedata) withall9runlabels",
+    "Tellworkflow_report finalinputs; buildfinalreportcompleteTrue andfinalZIP",
+    "InspectPDF pages/layout,verifyZIPallsourcehashes andforbiddenexclusions; finalChinesedeliverylinks+bestMeanL2"
+  ],
+  "audit_owner": "/root/validation doingread-onlyintegritychecks; no newtestsrerunneeded."
+}

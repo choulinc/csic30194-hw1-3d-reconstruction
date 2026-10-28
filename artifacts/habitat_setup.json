@@ -1,0 +1,9 @@
+{
+  "python": "/home/ubuntu/hw1_3d_reconstruction/.habitat/bin/python",
+  "habitat_sim_version": "0.3.3",
+  "headless": true,
+  "bullet": true,
+  "install_source": "https://github.com/facebookresearch/habitat-sim/blob/v0.3.3/README.md",
+  "micromamba_source": "https://micro.mamba.pm/api/micromamba/linux-64/latest",
+  "next_step": "Use this Python interpreter to run scripts/collect_second_floor.py."
+}

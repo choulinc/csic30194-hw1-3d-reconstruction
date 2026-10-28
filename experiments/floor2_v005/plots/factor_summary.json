@@ -1,0 +1,58 @@
+{
+  "RawPointCount": {
+    "count": 320,
+    "finite_count": 320,
+    "minimum": 185773.0,
+    "median": 262144.0,
+    "maximum": 262144.0
+  },
+  "VoxelizedPointYield": {
+    "count": 320,
+    "finite_count": 320,
+    "minimum": 306.0,
+    "median": 9636.5,
+    "maximum": 29869.0
+  },
+  "CoarseRANSACFitness": {
+    "count": 319,
+    "finite_count": 319,
+    "minimum": 0.3570741,
+    "median": 0.9375804,
+    "maximum": 1.0
+  },
+  "CoarseRANSACRMSE": {
+    "count": 319,
+    "finite_count": 319,
+    "minimum": 0.01074213,
+    "median": 0.02668732,
+    "maximum": 0.04401434
+  },
+  "CoarseRANSACCorrespondences": {
+    "count": 319,
+    "finite_count": 319,
+    "minimum": 306.0,
+    "median": 8664.0,
+    "maximum": 26093.0
+  },
+  "ICPInlierFitness": {
+    "count": 319,
+    "finite_count": 319,
+    "minimum": 0.2705649,
+    "median": 0.9378684,
+    "maximum": 1.0
+  },
+  "ICPInlierRMSE": {
+    "count": 319,
+    "finite_count": 319,
+    "minimum": 0.009242432,
+    "median": 0.01964215,
+    "maximum": 0.02788317
+  },
+  "ICPInlierCorrespondences": {
+    "count": 319,
+    "finite_count": 319,
+    "minimum": 254.0,
+    "median": 8648.0,
+    "maximum": 26045.0
+  }
+}

@@ -1,0 +1,33 @@
+# Intervention hypothesis: Baseline voxel yield collapses to120-172 points atframes142-145 while ICP reportszero fitness/zero correspondences at142and144; median yield3810.5 and95th-percentile ICP RMSE0.0385m motivate removingthe low-support tail and RMSEabove0.04m while retainingthe firstcamera.
+# Bands refer to unchanged baseline measurements; bridge pairs are re-registered.
+PREFIX hw1: <http://taica.course/hw1/ontology#>
+PREFIX exp: <http://taica.course/hw1/experiment/>
+SELECT DISTINCT ?frame ?frameIndex WHERE {
+  exp:floor2_v008 hw1:onBatch ?batch .
+  ?batch hw1:hasFrame ?frame .
+  ?frame hw1:frameIndex ?frameIndex ; hw1:hasDepthImage ?depth .
+  FILTER (?frameIndex = 0 || (
+    EXISTS {
+      ?o0 hw1:inExperiment exp:floor2_v008 ;
+          hw1:hasCurrentFrame ?depth ;
+          hw1:hasDefinition hw1:VoxelizedPointYield ;
+          hw1:value ?v0 .
+      FILTER (?v0 >= 500)
+    } &&
+    EXISTS {
+      ?o1 hw1:inExperiment exp:floor2_v008 ;
+          hw1:hasCurrentFrame ?depth ;
+          hw1:hasDefinition hw1:ICPInlierFitness ;
+          hw1:value ?v1 .
+      FILTER (?v1 >= 0.55)
+    } &&
+    EXISTS {
+      ?o2 hw1:inExperiment exp:floor2_v008 ;
+          hw1:hasCurrentFrame ?depth ;
+          hw1:hasDefinition hw1:ICPInlierRMSE ;
+          hw1:value ?v2 .
+      FILTER (?v2 <= 0.04)
+    }
+  ))
+}
+ORDER BY ?frameIndex

@@ -1,0 +1,25 @@
+[reconstruct] icpBackend from declaration: open3d
+[reconstruct] === baseline measuring run ===
+  frame    0/303
+  frame   25/303
+  frame   50/303
+  frame   75/303
+  frame  100/303
+  frame  125/303
+  frame  150/303
+  frame  175/303
+  frame  200/303
+  frame  225/303
+  frame  250/303
+  frame  275/303
+  frame  300/303
+  frame  303/303
+Mean L2 distance: 2.746773 meters  (over 304 frames, 304 reconstructed)
+[reconstruct] saved reconstruction image -> /home/ubuntu/hw1_3d_reconstruction/experiments/floor2_wide_v008/reconstruction.png
+[experiment] batch 'floor2_B123245028_wide': 304 frames -> 2426 pipeline factor occurrence(s)
+[experiment] experiment IRI  http://taica.course/hw1/experiment/floor2_wide_v008
+[experiment] declarationDigest ef1b713addea07dc2b44443bf99d92cd08e3276b1c1229218b6cd1a3aec30f69
+[experiment] appended 21547 triples below the marker -> experiments/floor2_wide_v008/floor2_wide_v008.ttl
+[experiment] this file is now SEALED: edit it above the marker and every reader will refuse it. Next: `api.py explore experiments/floor2_wide_v008/floor2_wide_v008.ttl`, then `reconstruct.py --experiment experiments/floor2_wide_v008/floor2_wide_v008.ttl`.
+[reconstruct] wrote baseline run: Mean L2 Distance = 2.7467730747645693 (stored as hw1:mapMeanL2 at file precision), runFrameCount = 304 -> experiments/floor2_wide_v008/floor2_wide_v008.ttl
+[reconstruct] measured run summary -> /home/ubuntu/hw1_3d_reconstruction/experiments/floor2_wide_v008/results_baseline_20261023T172930_255385Z.json

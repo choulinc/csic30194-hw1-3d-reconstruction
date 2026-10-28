@@ -1,0 +1,24 @@
+[reconstruct] experiments/floor2_v008/floor2_v008.ttl: experiment floor2_v008 on batch 'floor2_B123245028_auto', 320 frames, 2554 factor occurrences
+[reconstruct] icpBackend from experiment: open3d
+[reconstruct] SPARQL selection: 8 segment(s), 294 frames [0..33(34), 41..98(58), 100..139(40), 148..224(77), 232..292(61), 294..296(3), 298..311(14), 313..319(7)]
+[reconstruct] === selected run ===
+  frame    0/293
+  frame   25/293
+[1;33m[Open3D WARNING] Too few correspondences (108) after mutual filter, fall back to original correspondences.[0;m
+  frame   50/293
+  frame   75/293
+  frame  100/293
+  frame  125/293
+[1;33m[Open3D WARNING] Too few correspondences (71) after mutual filter, fall back to original correspondences.[0;m
+  frame  150/293
+  frame  175/293
+  frame  200/293
+[1;33m[Open3D WARNING] Too few correspondences (133) after mutual filter, fall back to original correspondences.[0;m
+  frame  225/293
+  frame  250/293
+  frame  275/293
+  frame  293/293
+Mean L2 distance: 11.075477 meters  (over 294 frames, 294 reconstructed)
+[reconstruct] saved reconstruction image -> /home/ubuntu/hw1_3d_reconstruction/experiments/floor2_v008/reconstruction.png
+[reconstruct] wrote selected run: Mean L2 Distance = 11.075476829199397 (stored as hw1:mapMeanL2 at file precision), runFrameCount = 294 -> experiments/floor2_v008/floor2_v008.ttl
+[reconstruct] measured run summary -> /home/ubuntu/hw1_3d_reconstruction/experiments/floor2_v008/results_selected_20261023T171736_500340Z.json

@@ -1,0 +1,19 @@
+# Intervention hypothesis: The redesigned capture hasmedianvoxel support5560.5; onlyframes159and160fallbelow1100(roughly20percentofmedian),with889and1019points. Testremovalofonlythesetwowea kgeometryviews whileavoidingthelongbridgesthatbroadfilteringcreatedinthenarrowcapture.
+# Bands refer to unchanged baseline measurements; bridge pairs are re-registered.
+PREFIX hw1: <http://taica.course/hw1/ontology#>
+PREFIX exp: <http://taica.course/hw1/experiment/>
+SELECT DISTINCT ?frame ?frameIndex WHERE {
+  exp:floor2_wide_v008 hw1:onBatch ?batch .
+  ?batch hw1:hasFrame ?frame .
+  ?frame hw1:frameIndex ?frameIndex ; hw1:hasDepthImage ?depth .
+  FILTER (?frameIndex = 0 || (
+    EXISTS {
+      ?o0 hw1:inExperiment exp:floor2_wide_v008 ;
+          hw1:hasCurrentFrame ?depth ;
+          hw1:hasDefinition hw1:VoxelizedPointYield ;
+          hw1:value ?v0 .
+      FILTER (?v0 >= 1100)
+    }
+  ))
+}
+ORDER BY ?frameIndex
