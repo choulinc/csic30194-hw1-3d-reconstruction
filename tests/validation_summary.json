@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-10-23T16:58:46.386470+00:00",
+  "command": "/home/ubuntu/hw1_3d_reconstruction/.venv/bin/python tests/run_validation.py",
+  "tests_run": 24,
+  "tests_passed": 24,
+  "tests_skipped": 0,
+  "failures": [],
+  "errors": [],
+  "skips": [],
+  "successful": true,
+  "elapsed_s": 4.596042825956829,
+  "dependencies_available": {
+    "numpy": true,
+    "open3d": true,
+    "cv2": true,
+    "scipy": true,
+    "rdflib": true
+  },
+  "scope": "Mathematical NumPy geometry, trajectory scoring, pipeline control-flow/callback, and report-manifest contracts use test doubles for Open3D/OpenCV. A separate native Open3D unprojection/FPFH/point-to-plane ICP smoke test and actual RDF seal/SPARQL tests run when their dependencies are available; unavailable checks are explicitly skipped.",
+  "limitations": "This suite uses synthetic fixtures and does not reconstruct the real Replica apartment. Passing checks establish no apartment reconstruction quality, scene coverage, or real trajectory error; those require separately recorded real-data runs.",
+  "source_sha256": {
+    "utils.py": "54e586a5c091661eab4ffd1103e58064436c924856a948809c2a9ffda249d151",
+    "reconstruct.py": "3a65c9aba4524b5d8288c14bee8173735b1c8697000dcf75dbcecc4f6257d742",
+    "tests/test_contracts.py": "238fda2eb56610acf81d2586c84299c25e2cb2ffb55e754e7d67bb8bf91a68ee",
+    "tests/test_native.py": "d78dc90d8c4bb702bea3182d9c55042932a1f473b38a957cdf5e64373874d47c",
+    "tests/test_run_summary.py": "780b4d1a0fcae8bd2ac5cac596c73a446ff06e898b3ff5ad34be63cf1e6bba2d"
+  },
+  "test_output": "test_capture_depth_scale_is_used_and_common_stems_are_numerically_sorted (test_contracts.GeometryContracts.test_capture_depth_scale_is_used_and_common_stems_are_numerically_sorted) ... ok\ntest_custom_icp_recovers_rigid_transform_without_open3d_icp (test_contracts.GeometryContracts.test_custom_icp_recovers_rigid_transform_without_open3d_icp) ... ok\ntest_empty_unprojection_and_shape_validation (test_contracts.GeometryContracts.test_empty_unprojection_and_shape_validation) ... ok\ntest_fov_changes_focal_length_and_public_depth_is_already_metric (test_contracts.GeometryContracts.test_fov_changes_focal_length_and_public_depth_is_already_metric) ... ok\ntest_map_accumulation_and_downsampling_do_not_change_trajectory (test_contracts.GeometryContracts.test_map_accumulation_and_downsampling_do_not_change_trajectory) ... ok\ntest_metric_first_pose_quaternion_and_image_to_habitat_axes (test_contracts.GeometryContracts.test_metric_first_pose_quaternion_and_image_to_habitat_axes) ... ok\ntest_metric_is_mean_euclidean_distance_without_gt_fitting (test_contracts.GeometryContracts.test_metric_is_mean_euclidean_distance_without_gt_fitting) ... ok\ntest_metric_maps_sparse_common_stems_and_anchors_first_selected_pose (test_contracts.GeometryContracts.test_metric_maps_sparse_common_stems_and_anchors_first_selected_pose) ... ok\ntest_missing_and_empty_ground_truth_return_infinity (test_contracts.GeometryContracts.test_missing_and_empty_ground_truth_return_infinity) ... ok\ntest_pose_chain_is_current_to_previous_in_order_and_callbacks_complete (test_contracts.GeometryContracts.test_pose_chain_is_current_to_previous_in_order_and_callbacks_complete) ... ok\ntest_preprocess_neighborhoods_and_point_to_plane_backend (test_contracts.GeometryContracts.test_preprocess_neighborhoods_and_point_to_plane_backend) ... ok\ntest_unprojection_non_square_intrinsics_invalids_colors_and_order (test_contracts.GeometryContracts.test_unprojection_non_square_intrinsics_invalids_colors_and_order) ... ok\ntest_unreadable_skip_metadata_prevents_ground_truth_row_shift (test_contracts.GeometryContracts.test_unreadable_skip_metadata_prevents_ground_truth_row_shift) ... ok\ntest_zero_depth_frames_still_emit_complete_zero_support_evidence (test_contracts.GeometryContracts.test_zero_depth_frames_still_emit_complete_zero_support_evidence) ... ok\ntest_native_unprojection_preprocessing_and_identity_point_to_plane_icp (test_native.NativeOpen3DChecks.test_native_unprojection_preprocessing_and_identity_point_to_plane_icp) ... ok\ntest_baseline_selected_write_preserves_seal_and_factor_evidence (test_real_rdf.ActualRDFWorkflowTests.test_baseline_selected_write_preserves_seal_and_factor_evidence) ... ok\ntest_editing_sealed_declaration_is_rejected (test_real_rdf.ActualRDFWorkflowTests.test_editing_sealed_declaration_is_rejected) ... ok\ntest_missing_measurement_cannot_be_sealed (test_real_rdf.ActualRDFWorkflowTests.test_missing_measurement_cannot_be_sealed) ... ok\ntest_roundtrip_complete_factor_occurrences_and_real_sparql (test_real_rdf.ActualRDFWorkflowTests.test_roundtrip_complete_factor_occurrences_and_real_sparql) ... ok\ntest_static_plot_export_rejects_missing_machine_evidence (test_real_rdf.ActualRDFWorkflowTests.test_static_plot_export_rejects_missing_machine_evidence) ... ok\ntest_static_plot_export_uses_real_evidence_and_preserves_turtle (test_real_rdf.ActualRDFWorkflowTests.test_static_plot_export_uses_real_evidence_and_preserves_turtle) ... ok\ntest_unknown_selection_and_resealing_are_rejected (test_real_rdf.ActualRDFWorkflowTests.test_unknown_selection_and_resealing_are_rejected) ... ok\ntest_segment_metadata_preserves_selection_gap_information (test_run_summary.RunSummaryContracts.test_segment_metadata_preserves_selection_gap_information) ... ok\ntest_summary_records_actual_processed_stems_and_nonfinite_metric_as_null (test_run_summary.RunSummaryContracts.test_summary_records_actual_processed_stems_and_nonfinite_metric_as_null) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 4.596s\n\nOK\n"
+}

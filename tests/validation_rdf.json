@@ -1,0 +1,32 @@
+{
+  "scope": "Real RDFLib integration on temporary synthetic RGB-D fixtures; these are semantic workflow checks, not apartment reconstruction results.",
+  "recorded_utc": "2026-10-23T16:37:26.529409+00:00",
+  "dependency": {
+    "rdflib": "7.1.4",
+    "source": "https://github.com/RDFLib/rdflib/tree/7.1.4",
+    "commit": "95eda41ff7b40dd69e19b8791b7fe7b8c666f625",
+    "installation": "Official pure Python source restored into excluded local .deps; metadata reconstructed from upstream pyproject.toml."
+  },
+  "command": "PYTHONPATH=.deps PYTHONWARNINGS=ignore python3 -m unittest discover -s tests -p test_real_rdf.py -v",
+  "tests_run": 7,
+  "passed": 7,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "ontology_triples": 313,
+  "verified": [
+    "Complete18 pipeline occurrences for3 synthetic frame stems2,7,11",
+    "Actual SPARQL frame subset selection and foreign frame rejection",
+    "Baseline and selected run roundtrip with declared evidence unchanged",
+    "Declaration digest tampering rejection",
+    "Incomplete measurement sealing and resealing rejection",
+    "Actual Matplotlib PNG timeline/distribution export from18 RDF occurrences with CSV row count and original Turtle byte preservation",
+    "Static plot exporter rejects incomplete sealed machine evidence"
+  ],
+  "api_sha256": "9cb5a72ce82a7a073c1689bbc77c0b4546b41bea5a47a1c9acc0f2f1fbbb014d",
+  "ontology_sha256": "9313eb7c9b5a0128f416713a103afa70fe9cae3477d3b49d45c170fc8a111a59",
+  "notes": [
+    "Deprecation warnings from newer pyparsing APIs occurred; all five tests passed.",
+    "Synthetic frame capture and experiment Turtle files were temporary and removed."
+  ]
+}

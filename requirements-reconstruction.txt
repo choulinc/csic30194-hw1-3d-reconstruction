@@ -1,0 +1,11 @@
+# Standalone reconstruction and verification environment; Habitat collection
+# additionally requires the course Pixi environment and Replica scene assets.
+numpy>=1.24,<2
+opencv-python==4.8.0.76
+open3d==0.19.0
+scipy>=1.10,<2
+Pillow>=9
+rdflib>=7,<8
+matplotlib>=3.7,<4
+panel==1.4.5
+bokeh==3.4.3
