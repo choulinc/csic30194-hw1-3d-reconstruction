@@ -1,0 +1,29 @@
+# Local environments, dependencies, and tools
+/.venv/
+/.habitat/
+/.deps/
+/.tools/
+/.pixi/
+
+# Downloaded datasets and raw RGB-D captures
+/replica_v1/
+/downloads/
+/eval/
+
+# Local agent and credential metadata
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+
+# Python and editor caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Large interactive plots; measured results and PNG figures remain tracked
+/experiments/**/plots/*.html
