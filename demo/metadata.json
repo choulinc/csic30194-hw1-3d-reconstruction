@@ -1,0 +1,25 @@
+{
+  "source_capture_frames": 304,
+  "displayed_point_count": 55000,
+  "animation_frames": 60,
+  "rotation_fps": 8,
+  "mean_l2_m": 0.3031802995154029,
+  "original_total_runtime_s": 628.994530008873,
+  "registration_rerun": false,
+  "all_capture_frames_replayed": true,
+  "gt_used_for": "Evaluation and reference overlay only; never point-cloud placement.",
+  "visualization_only_voxel_m": 0.08,
+  "ceiling_crop_margin_m": 1.0,
+  "accumulation_display": "First observed representative per display voxel; no future point or colour is revealed early.",
+  "limitations": "Playback is accelerated. Display points are thinned. The estimated map retains drift and unobserved surfaces.",
+  "sources": {
+    "experiments/floor2_wide_rgb_guard/rgb_diagnostics_1793605593175211846.json": "d1cdffee94d4b8cd740a5b55566c0a6b68b3f7f6d6039a63f4398fa4ab2fa7e9",
+    "experiments/floor2_wide_rgb_guard/results_baseline_20261102T075702_169763Z.json": "4c748c9eb9c2424aa163ebbf23ab51cf6d26406a0ab4c766d77334552a74d3f3",
+    "utils.py": "54e586a5c091661eab4ffd1103e58064436c924856a948809c2a9ffda249d151"
+  },
+  "renderer_sha256": "2e1121da534093fb44cbbfa358e569e62e54bc53ce651886713d53b6335911f9",
+  "documentation": [
+    "https://plotly.com/python/3d-scatter-plots/",
+    "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html"
+  ]
+}
