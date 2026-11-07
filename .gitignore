@@ -10,7 +10,7 @@
 /downloads/
 /eval/
 
-# Local agent and credential metadata
+# Local settings and credentials
 /.aws/
 /.codex/
 /.agents/
@@ -25,5 +25,11 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# Large interactive plots; measured results and PNG figures remain tracked
-/experiments/**/plots/*.html
+# Generated runs, figures, and report-authoring files
+/experiments/
+/artifacts/
+/report_status.json
+/report.tex
+/analysis.json
+/*.zip
+/*.zip.sha256

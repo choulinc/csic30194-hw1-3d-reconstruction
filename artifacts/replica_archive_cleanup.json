@@ -1,8 +1,0 @@
-{
-  "archive": "/home/ubuntu/hw1_3d_reconstruction/downloads/apartment_0.zip",
-  "checked_files": 44,
-  "verified_uncompressed_bytes": 7883641347,
-  "archive_bytes_removed": 5808878555,
-  "verification_seconds": 2.8625445779180154,
-  "method": "Every extracted member size and CRC32 matches original ZIP directory; extracted scene retained."
-}

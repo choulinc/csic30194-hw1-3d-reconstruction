@@ -108,7 +108,7 @@ def local_icp_algorithm(source_down, target_down, trans_init, threshold):
             relative_fitness=1e-6, relative_rmse=1e-6, max_iteration=100))
 
 
-def my_local_icp_algorithm(source_down, target_down, trans_init, voxel_size):
+def my_local_icp_algorithm_v1(source_down, target_down, trans_init, voxel_size):
     """Bonus point-to-point ICP: nearest neighbors and Kabsch rigid updates.
 
     Use cKDTree when SciPy is available, otherwise Open3D's KD-tree only for
@@ -168,6 +168,23 @@ def my_local_icp_algorithm(source_down, target_down, trans_init, voxel_size):
         previous_error = error
     return o3d.pipelines.registration.evaluate_registration(
         source_down, target_down, threshold, transform)
+
+
+
+def my_local_icp_algorithm(source_down, target_down, trans_init, voxel_size):
+    """Bonus v2: own point-to-plane least squares with SE(3) updates.
+
+    The standard preprocessing supplies target normals. Point-to-point v1 is
+    retained as a fallback for callers that provide clouds without normals.
+    Required native point-to-plane ICP remains in local_icp_algorithm.
+    """
+    if not target_down.has_normals():
+        return my_local_icp_algorithm_v1(source_down, target_down, trans_init, voxel_size)
+    from icp_refinements import custom_icp
+    result, _ = custom_icp(source_down, target_down, trans_init,
+                          1.5 * _positive(voxel_size, "voxel_size"),
+                          formulation="point_to_plane", max_iterations=100)
+    return result
 
 
 def remove_ceiling_points(point_cloud, margin=1.0):

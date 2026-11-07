@@ -44,8 +44,11 @@ def main():
                         help="Accumulate both maps and save actual map/trajectory images")
     parser.add_argument("--map-voxel-size", type=float, default=0.03,
                         help="Map-only downsampling in metres when --build-cloud is enabled")
+    parser.add_argument("--legacy-custom", action="store_true", help="Reproduce original point-to-point v1 instead of improved point-to-plane v2")
     parser.add_argument("--out", type=Path, default=ROOT / "artifacts/bonus_icp.json")
     args = parser.parse_args()
+    if args.legacy_custom:
+        utils.my_local_icp_algorithm = utils.my_local_icp_algorithm_v1
     if args.frame_count < 2:
         parser.error("frame-count must be at least two")
     if not np.isfinite(args.voxel_size) or args.voxel_size <= 0:
@@ -134,10 +137,14 @@ def main():
             "icp_parameters": ({"formulation": "point-to-plane", "max_iterations": 100,
                 "correspondence_threshold_m": args.voxel_size * 1.5,
                 "relative_fitness": 1e-6, "relative_rmse": 1e-6} if backend == "open3d" else
-                {"formulation": "point-to-point Kabsch", "nearest_neighbors": "scipy cKDTree",
+                ({"formulation": "point-to-point Kabsch v1", "nearest_neighbors": "scipy cKDTree",
                  "max_iterations": 60, "minimum_correspondences": 10,
                  "correspondence_threshold_m": args.voxel_size * 1.5,
-                 "mean_inlier_error_change_tolerance_m": 1e-6}),
+                 "mean_inlier_error_change_tolerance_m": 1e-6} if args.legacy_custom else
+                {"formulation": "custom point-to-plane least squares and SE3 v2", "nearest_neighbors": "scipy cKDTree",
+                 "max_iterations": 100, "minimum_correspondences": 10,
+                 "correspondence_threshold_m": args.voxel_size * 1.5,
+                 "fitness_change_tolerance": 1e-6, "rmse_change_tolerance_m": 1e-6})),
         }
         output["runs"].append(run)
         save()
